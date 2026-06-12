@@ -1,0 +1,22 @@
+# 1. motor up
+openarm-can-configure-socketcan can0 -fd -b 1000000 -d 5000000
+ip link set can0 down
+sudo ip link set can0 type can bitrate 1000000 dbitrate 5000000 fd on
+sudo ip link set can0 up
+openarm-can-configure-socketcan can1 -fd -b 1000000 -d 5000000
+ip link set can1 down
+sudo ip link set can1 type can bitrate 1000000 dbitrate 5000000 fd on
+sudo ip link set can1 up
+
+# check
+ip -details link show can0
+ip -details link show can1
+
+
+# launch
+## real
+ros2 launch openarm_bringup openarm.bimanual.launch.py \
+  use_fake_hardware:=false \
+  right_can_interface:=can0 \
+  left_can_interface:=can1 \
+  arm_type:=v10

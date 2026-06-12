@@ -1,0 +1,20 @@
+[INFO] [1781176733.945120802] [inverse3_bridge]: === Serial Blocking Latency Report (10s window) ===
+[INFO] [1781176733.945161186] [inverse3_bridge]: [Left  Inv3 EndEffectorForce   ]  mean=0.0us  std=0.0us  p95=0us  p99=0us  min=0us  max=0us
+[INFO] [1781176733.945170167] [inverse3_bridge]: [Left  Grip GetVersegripStatus ]  mean=0.0us  std=0.0us  p95=0us  p99=0us  min=0us  max=0us
+[INFO] [1781176733.945249799] [inverse3_bridge]: [Right Inv3 EndEffectorForce   ]  mean=170.4us  std=47.2us  p95=265us  p99=307us  min=73us  max=332us
+[INFO] [1781176733.945301484] [inverse3_bridge]: [Right Grip GetVersegripStatus ]  mean=15.8us  std=4.5us  p95=25us  p99=35us  min=12us  max=64us
+[INFO] [1781176733.945307368] [inverse3_bridge]: [Left  publish_arm total       ]  mean=0.0us  std=0.0us  p95=0us  p99=0us
+[INFO] [1781176733.945379056] [inverse3_bridge]: [Right publish_arm total       ]  mean=207.7us  std=48.1us  p95=300us  p99=350us
+[INFO] [1781176733.945456782] [inverse3_bridge]: [pub_timer total               ]  mean=210.7us  std=48.2us  p95=302us  p99=354us
+[INFO] [1781176733.945524069] [inverse3_bridge]: [Timer interval jitter         ]  mean=9999.5us expected=10000us  p99=10120us  max=10161us
+[INFO] [1781176733.945529864] [inverse3_bridge]: ===================================================
+[INFO] [1781176743.945227257] [inverse3_bridge]: === Serial Blocking Latency Report (10s window) ===
+[INFO] [1781176743.945280406] [inverse3_bridge]: [Left  Inv3 EndEffectorForce   ]  mean=0.0us  std=0.0us  p95=0us  p99=0us  min=0us  max=0us
+[INFO] [1781176743.945299847] [inverse3_bridge]: [Left  Grip GetVersegripStatus ]  mean=0.0us  std=0.0us  p95=0us  p99=0us  min=0us  max=0us
+[INFO] [1781176743.945426201] [inverse3_bridge]: [Right Inv3 EndEffectorForce   ]  mean=179.3us  std=53.1us  p95=284us  p99=324us  min=65us  max=364us
+[INFO] [1781176743.945531786] [inverse3_bridge]: [Right Grip GetVersegripStatus ]  mean=17.9us  std=5.6us  p95=27us  p99=34us  min=12us  max=57us
+[INFO] [1781176743.945546635] [inverse3_bridge]: [Left  publish_arm total       ]  mean=0.0us  std=0.0us  p95=0us  p99=0us
+[INFO] [1781176743.945670478] [inverse3_bridge]: [Right publish_arm total       ]  mean=218.8us  std=54.3us  p95=323us  p99=364us
+[INFO] [1781176743.945797642] [inverse3_bridge]: [pub_timer total               ]  mean=221.8us  std=54.5us  p95=326us  p99=367us
+[INFO] [1781176743.945928616] [inverse3_bridge]: [Timer interval jitter         ]  mean=9999.4us expected=10000us  p99=10119us  max=10143us
+[INFO] [1781176743.945943557] [inverse3_bridge]: ===================================================
